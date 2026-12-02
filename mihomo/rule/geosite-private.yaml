@@ -123,7 +123,6 @@ payload:
   - "+.wifi.cmcc"
   - "+.zte.home"
   - "asusrouter.com"
-  - "board.zash.run.place"
   - "dash.sing-box.app"
   - "instant.arubanetworks.com"
   - "local.adguard.org"
@@ -142,4 +141,3 @@ payload:
   - "www.miwifi.com"
   - "www.routerlogin.com"
   - "yacd.metacubex.one"
-  - "zephyruso.github.io"

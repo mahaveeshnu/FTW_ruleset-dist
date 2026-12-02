@@ -4,7 +4,6 @@
     {
       "domain": [
         "asusrouter.com",
-        "board.zash.run.place",
         "dash.sing-box.app",
         "instant.arubanetworks.com",
         "local.adguard.org",
@@ -22,8 +21,7 @@
         "www.asusrouter.com",
         "www.miwifi.com",
         "www.routerlogin.com",
-        "yacd.metacubex.one",
-        "zephyruso.github.io"
+        "yacd.metacubex.one"
       ],
       "domain_suffix": [
         "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa",

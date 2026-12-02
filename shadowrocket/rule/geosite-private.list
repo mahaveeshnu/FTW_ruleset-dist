@@ -1,5 +1,4 @@
 DOMAIN,asusrouter.com
-DOMAIN,board.zash.run.place
 DOMAIN,dash.sing-box.app
 DOMAIN,instant.arubanetworks.com
 DOMAIN,local.adguard.org
@@ -18,7 +17,6 @@ DOMAIN,www.asusrouter.com
 DOMAIN,www.miwifi.com
 DOMAIN,www.routerlogin.com
 DOMAIN,yacd.metacubex.one
-DOMAIN,zephyruso.github.io
 DOMAIN-REGEX,^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$
 DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,10.in-addr.arpa
