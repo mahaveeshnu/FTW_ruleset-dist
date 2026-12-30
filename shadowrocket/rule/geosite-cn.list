@@ -187,6 +187,7 @@ DOMAIN,dc1.ksn.kaspersky-labs.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.microsoft.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,dg-meta.video.google.com
@@ -12611,6 +12612,11 @@ DOMAIN-SUFFIX,allptt.com
 DOMAIN-SUFFIX,allrace.com
 DOMAIN-SUFFIX,allred.vip
 DOMAIN-SUFFIX,allsafeip.com
+DOMAIN-SUFFIX,allsaints.group
+DOMAIN-SUFFIX,allsaints.site
+DOMAIN-SUFFIX,allsaints.tv
+DOMAIN-SUFFIX,allsaintsapp.cn
+DOMAIN-SUFFIX,allsaintsm.com
 DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,allschool.com
 DOMAIN-SUFFIX,allschoolcdn.com
@@ -13990,6 +13996,11 @@ DOMAIN-SUFFIX,aso100.com
 DOMAIN-SUFFIX,aso114.com
 DOMAIN-SUFFIX,aso120.com
 DOMAIN-SUFFIX,asoasm.com
+DOMAIN-SUFFIX,asofme.cn
+DOMAIN-SUFFIX,asofme.com
+DOMAIN-SUFFIX,asofone.cn
+DOMAIN-SUFFIX,asofone.com
+DOMAIN-SUFFIX,asofone.xyz
 DOMAIN-SUFFIX,asosde.com
 DOMAIN-SUFFIX,asosoaiid.com
 DOMAIN-SUFFIX,asp168.com
@@ -14992,6 +15003,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduxiaoshuo.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyun.com
 DOMAIN-SUFFIX,baiduyun.wiki
 DOMAIN-SUFFIX,baiduyuncdn.cn
@@ -20727,6 +20739,7 @@ DOMAIN-SUFFIX,cddq120.com
 DOMAIN-SUFFIX,cddscj.com
 DOMAIN-SUFFIX,cddsgk.com
 DOMAIN-SUFFIX,cddwlkj.com
+DOMAIN-SUFFIX,cddyjy.com
 DOMAIN-SUFFIX,cdea4d2cb10261.beer
 DOMAIN-SUFFIX,cdeaa.com
 DOMAIN-SUFFIX,cded23c0b11011.beer
@@ -21559,6 +21572,7 @@ DOMAIN-SUFFIX,cgreentown.com
 DOMAIN-SUFFIX,cgris.net
 DOMAIN-SUFFIX,cgrpark.com
 DOMAIN-SUFFIX,cgrzzl.com
+DOMAIN-SUFFIX,cgsan.com
 DOMAIN-SUFFIX,cgsec.com
 DOMAIN-SUFFIX,cgsfusion.com
 DOMAIN-SUFFIX,cgsoft.net
@@ -24953,6 +24967,7 @@ DOMAIN-SUFFIX,cn-5.com
 DOMAIN-SUFFIX,cn-ab.com
 DOMAIN-SUFFIX,cn-aci.com
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-bldc.com
 DOMAIN-SUFFIX,cn-bowei.com
 DOMAIN-SUFFIX,cn-boxing.com
@@ -28366,6 +28381,7 @@ DOMAIN-SUFFIX,cyrx.com
 DOMAIN-SUFFIX,cys.world
 DOMAIN-SUFFIX,cysq.com
 DOMAIN-SUFFIX,cystool.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyswkj.com
 DOMAIN-SUFFIX,cyswxa.com
 DOMAIN-SUFFIX,cysy-cn.com
@@ -29217,6 +29233,7 @@ DOMAIN-SUFFIX,dashikou.com
 DOMAIN-SUFFIX,dashisx.com
 DOMAIN-SUFFIX,dashitech.com
 DOMAIN-SUFFIX,dashiyou.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,dashu.com
 DOMAIN-SUFFIX,dashubaba.com
 DOMAIN-SUFFIX,dashuju123.com
@@ -31764,6 +31781,7 @@ DOMAIN-SUFFIX,doubaninfo.com
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubaozhidao.com
@@ -60243,6 +60261,7 @@ DOMAIN-SUFFIX,kdcloud.com
 DOMAIN-SUFFIX,kdclub.net
 DOMAIN-SUFFIX,kdcnu.com
 DOMAIN-SUFFIX,kdf.ink
+DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdgcsoft.com
 DOMAIN-SUFFIX,kdhaf.com
 DOMAIN-SUFFIX,kdhj-edu.net
@@ -68805,6 +68824,7 @@ DOMAIN-SUFFIX,minigui.org
 DOMAIN-SUFFIX,minihaowan.com
 DOMAIN-SUFFIX,minimaituan.com
 DOMAIN-SUFFIX,minimax.chat
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimax.io
 DOMAIN-SUFFIX,minimaxi.com
 DOMAIN-SUFFIX,mining120.com
@@ -69330,6 +69350,7 @@ DOMAIN-SUFFIX,modelers.cn
 DOMAIN-SUFFIX,modelltd.com
 DOMAIN-SUFFIX,modelones.com
 DOMAIN-SUFFIX,modelscope.ai
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,modelscope.net
 DOMAIN-SUFFIX,modelwhale.com
 DOMAIN-SUFFIX,modeng178.com
@@ -77851,6 +77872,7 @@ DOMAIN-SUFFIX,qianwanku.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,qianxiangbank.com
 DOMAIN-SUFFIX,qianxibj.net
 DOMAIN-SUFFIX,qianximiye.com
@@ -86189,6 +86211,7 @@ DOMAIN-SUFFIX,siliantecai.com
 DOMAIN-SUFFIX,siliaobaba.com
 DOMAIN-SUFFIX,siliaokelijixie.com
 DOMAIN-SUFFIX,silicon-magic.com
+DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,silicongo.com
 DOMAIN-SUFFIX,siliconvisionlabs.com
 DOMAIN-SUFFIX,silikron.com
@@ -91929,6 +91952,7 @@ DOMAIN-SUFFIX,tencentcloudga030.net
 DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.com
 DOMAIN-SUFFIX,tencentcloudns.com
