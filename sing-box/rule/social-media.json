@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "ads-api.twitter.com",
         "fbcdn-a.akamaihd.net",
         "lf16-effectcdn.byteeffecttos-g.com",
         "lf16-pkgcdn.pitaya-clientai.com",
@@ -25,8 +26,12 @@
         "acheter-followers-instagram.com",
         "acheterdesfollowersinstagram.com",
         "acheterfollowersinstagram.com",
+        "ads-api.tiktok.com",
+        "ads-sg.tiktok.com",
         "ads-twitter.com",
+        "ads.tiktok.com",
         "advancediddetection.com",
+        "analytics-sg.tiktok.com",
         "analytics.facebook.com",
         "analytics.tiktok.com",
         "askfacebook.net",
